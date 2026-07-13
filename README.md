@@ -97,3 +97,6 @@ Create:
  
 After creating the files, confirm the structure is correct.
 ```
+
+
+<img width="1514" height="860" alt="image" src="https://github.com/user-attachments/assets/09796f55-1f34-4484-8674-15c7fbf5cf70" />
